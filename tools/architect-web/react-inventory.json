@@ -1,0 +1,1125 @@
+{
+ "github": [
+  {
+   "repo": "matchpoint-aegis-audit",
+   "path": "AEGISDashboard.tsx",
+   "sha256": "7a128844b0b53edb8cce06b993cc55eecad0961d789f1ddb7b3817b4c2409413",
+   "refs": [
+    "0853856b5dc5dea9f52158c87cb0371c02b8fe31",
+    "2eb04c390d262bb25bffde134836f3f962eee825"
+   ]
+  },
+  {
+   "repo": "matchpoint-aegis-audit",
+   "path": "AICoachFeed.tsx",
+   "sha256": "fbdcede7d4203b4464efaa2b0e79b08b838781e3559ff289e35973864746cda0",
+   "refs": [
+    "0853856b5dc5dea9f52158c87cb0371c02b8fe31",
+    "2eb04c390d262bb25bffde134836f3f962eee825"
+   ]
+  },
+  {
+   "repo": "matchpoint-aegis-audit",
+   "path": "ELCMatrix.tsx",
+   "sha256": "9d9745be100b72c5f9988899dc69b3b37dd0934acbdb8eb2dae013ab8934478d",
+   "refs": [
+    "0853856b5dc5dea9f52158c87cb0371c02b8fe31",
+    "2eb04c390d262bb25bffde134836f3f962eee825"
+   ]
+  },
+  {
+   "repo": "matchpoint-aegis-audit",
+   "path": "FrustrationTracker.tsx",
+   "sha256": "e63304bbfa8af30a6a7fe24f43c550ba569fb9d1170e0430ce820a594ba9528e",
+   "refs": [
+    "0853856b5dc5dea9f52158c87cb0371c02b8fe31",
+    "2eb04c390d262bb25bffde134836f3f962eee825"
+   ]
+  },
+  {
+   "repo": "matchpoint-aegis-audit",
+   "path": "LiveHeatmap.tsx",
+   "sha256": "becf8f2ae1099bcae19e60010b99105ff01482fa5ac80f7dc6c14574bb203ffe",
+   "refs": [
+    "0853856b5dc5dea9f52158c87cb0371c02b8fe31",
+    "2eb04c390d262bb25bffde134836f3f962eee825"
+   ]
+  },
+  {
+   "repo": "matchpoint-aegis-audit",
+   "path": "MomentumOscilloscope.tsx",
+   "sha256": "7182450795e9b4495cb240c347900ce7d7bc0a07d5407b8aeb26733cd019dd68",
+   "refs": [
+    "0853856b5dc5dea9f52158c87cb0371c02b8fe31",
+    "2eb04c390d262bb25bffde134836f3f962eee825"
+   ]
+  },
+  {
+   "repo": "matchpoint-aegis-audit",
+   "path": "PlayerProfileCard.tsx",
+   "sha256": "f184fde664fe8fba0068d15fbc25f8facf221b8b74c8811c0b62b4ec42a0b89b",
+   "refs": [
+    "0853856b5dc5dea9f52158c87cb0371c02b8fe31",
+    "2eb04c390d262bb25bffde134836f3f962eee825"
+   ]
+  },
+  {
+   "repo": "matchpoint-aegis-audit",
+   "path": "RallyTimeline.tsx",
+   "sha256": "f102f94f75937dd7c9136099a32d35ce6a4019952bb3d90f053f60cd892a5315",
+   "refs": [
+    "0853856b5dc5dea9f52158c87cb0371c02b8fe31",
+    "2eb04c390d262bb25bffde134836f3f962eee825"
+   ]
+  },
+  {
+   "repo": "matchpoint-aegis-audit",
+   "path": "ScoreBoard.tsx",
+   "sha256": "0fedc4cd53a53254c4717ca4ae580020c32a9b2b7b3c439569f3a282a557ec0e",
+   "refs": [
+    "0853856b5dc5dea9f52158c87cb0371c02b8fe31",
+    "2eb04c390d262bb25bffde134836f3f962eee825"
+   ]
+  },
+  {
+   "repo": "matchpoint-aegis-audit",
+   "path": "ServeSpeedRadar.tsx",
+   "sha256": "1a66e00136e9e7ecd3448d439ddb28b9376c2ab30bb9bcc3bf578f96827e8b55",
+   "refs": [
+    "0853856b5dc5dea9f52158c87cb0371c02b8fe31",
+    "2eb04c390d262bb25bffde134836f3f962eee825"
+   ]
+  },
+  {
+   "repo": "matchpoint-dashboard",
+   "path": "src/components/Footer.jsx",
+   "sha256": "c14f63a30796046dcbbc5d67bbce1b02fe88b8b92fcf3fa31e852308213ab36a",
+   "refs": [
+    "cbc7e49303b05df090eb1e1533de54907ffc32d7"
+   ]
+  },
+  {
+   "repo": "matchpoint-dashboard",
+   "path": "src/components/ProtectedRoute.jsx",
+   "sha256": "e47eeba7d97083b76c79a6acdc53dc64ecc9dbb7d472cb92d8b2865ad504444e",
+   "refs": [
+    "542a71c67b1e3604db5d5684c70cd1c16db5d982",
+    "cbc7e49303b05df090eb1e1533de54907ffc32d7"
+   ]
+  },
+  {
+   "repo": "matchpoint-dashboard",
+   "path": "src/components/Sidebar.jsx",
+   "sha256": "fe6b5a1960086bc048a3725b0ce111fc139e2383f18f3ab995e4185ff93e789f",
+   "refs": [
+    "0df3fdf34dc1da82cf63bd6d58e02a187d5fc524",
+    "cbc7e49303b05df090eb1e1533de54907ffc32d7"
+   ]
+  },
+  {
+   "repo": "matchpoint-dashboard",
+   "path": "src/components/Navigation.jsx",
+   "sha256": "9adaa6ca1f6097be038c623fe235aba9ded21209cad2b0a14f12d30ff506dbdf",
+   "refs": [
+    "86a9a9ee793bde83d7d69a9f55976eacd7077d32",
+    "cbc7e49303b05df090eb1e1533de54907ffc32d7"
+   ]
+  },
+  {
+   "repo": "matchpoint-dashboard",
+   "path": "src/pages/Dashboard.jsx",
+   "sha256": "11bd8a8829e2efa4078d033dd00c2663491896ca40f59bf5633b1d4902fb1bde",
+   "refs": [
+    "e6b7daf8701ad574a565681cdc4dd3ea58a1c553",
+    "cbc7e49303b05df090eb1e1533de54907ffc32d7"
+   ]
+  },
+  {
+   "repo": "matchpoint-dashboard",
+   "path": "src/App.jsx",
+   "sha256": "3c2133cfdc0a60c443d0df0668c31d092315e8d7a10b5bbc56ae676eef8b720f",
+   "refs": [
+    "c4b0d9a6308cc049a70127f77953b6d78bcc12ad",
+    "cbc7e49303b05df090eb1e1533de54907ffc32d7"
+   ]
+  },
+  {
+   "repo": "matchpoint-dashboard",
+   "path": "src/App.js",
+   "sha256": "d70ec964c2ed7ba0188276c70def612e77ae0f9aca8d5b9fb1f9faa0b62ce2c3",
+   "refs": [
+    "54ae279f05f84428e81dab4c49e5dfd65bc927a2",
+    "cbc7e49303b05df090eb1e1533de54907ffc32d7"
+   ]
+  },
+  {
+   "repo": "matchpoint-dashboard",
+   "path": "src/App.js",
+   "sha256": "e1443abec20fe3ddc4048e0da242ef662956c2bdb8ae39d9cb1e7929c1e45d30",
+   "refs": [
+    "562208a19d40184698c0843c71f1e5d7aaa1b15a"
+   ]
+  },
+  {
+   "repo": "The-Hive",
+   "path": "experiments/matchpoint-prototype/fusion/aegis-ui/src/App.tsx",
+   "sha256": "58624f0c548fb03f5f7b295f8b999af3c3f5a731d6c894b4ae98ae9f764fa460",
+   "refs": [
+    "34df0c12b4ccb158d3a8be4c5e682a3d1876ef63",
+    "469927cc4862f9545f3e71d56afacc2e08965602",
+    "68a64e6d9c9242b30535eaab80b4f1b813c6f9f9",
+    "ce1f1dce415d25018200cbaadda1fae65ff12a25",
+    "31766dea9942f8fa1559bea57e042d04bb6082e4",
+    "f792e55dcc8b315d201e57c1bbd57aa28a14abb6",
+    "6479a5eb81f2fc5eccbd61061f32f97cc3c857d9",
+    "54003ad2e4695e7cfb303adabe89ded89e9ee0dc",
+    "f8bf9e382ed9d6370dfc2be50c927aef2124b272",
+    "da6254f1a9ec1848a8b2187ba490271cb3bed92a",
+    "3956d2ca2a1e619069614f5b9d01fd7b42dfba49",
+    "9b6b14728a6dac863c902cb64e51842b5a14458c",
+    "178df0bacf02e4f6b36870731c39a90feefa1c1e",
+    "e4c767776507e7b252a74809a4f071798610ff6a",
+    "41ee81b0f3674c37b9e1ca1a213dfeb330ef1885",
+    "dcb9a3ceebb176868d3530f9c30b1b6d638fb5e1",
+    "70e10ef3c89a8b7cb8cef7e9b77453090e16c029",
+    "ac257d3abd2d7b20fbe7663d034a9e2cd9f86c7a",
+    "78b23099ea53f149a8c3eee1a444b7abaf0dd5ac",
+    "bfc5ea09db716ebf6b2ecb297d47f40b7f7745a5",
+    "26ce0a4ab7ab190b7f8e26464cb859ff1b80643b",
+    "5c50934a9f47b85d98be2576b82237d4dd8cd7ff",
+    "edfecc17918839c440ec33d450436b7dcaa8578b",
+    "027e3ae3890be86ec03cf65c8985022f6d9f8b94",
+    "3219fde24c696132548bc1855da05249862d39db",
+    "3c32bfc05ab93721c54114090ad8b420a5c3ed35",
+    "cc33860efad4b5c44febfb9592d094f7af71094c",
+    "a05427d132bcf0308d2937e6f351ea6a39f05387",
+    "f178e74489f4e26a62e8d818aa606388812fefca",
+    "4f41e7fc837f0336caceb0b4e92b2de4b8c55ee5",
+    "6bf153b366c4e16fb579585052ffd3ec06820ab8",
+    "045cb161562107cf603964f5b7a4a2237ef603b2",
+    "68604f0f798f84a8d8e1fa93e36c0baa204cba71",
+    "e3bb1a462e2831a8f7e57f366cfd01baab59749c",
+    "5fbef44160b2c3eeb6f83441b2ac5a1c326458ed",
+    "b60ffece7829d6d9c22e8aead4d4c1239d1850fb",
+    "7b31a1c5623c48d089c10dc639f55357c763b61f",
+    "6bd38b82b7e0e591aabacde5c999bc2a6aff50f8",
+    "21dcdc3affeef528649442915c392514e4f78f30",
+    "2f6f0c3d57429ae15ac17b9d0b47e567cccfec11",
+    "addb5ed11adae910c482759b802238b973f720f8",
+    "2f1d02c20dda603f3802a68454aac574adb26a94",
+    "20039cc7d9667c59087b1bf3baca0cb11fb9aebb",
+    "0de1966f53e59c4c5e410351a0760eabadfbf946",
+    "840e3d04a9c4b49d8d0c866b48b292b326010d4e",
+    "5850b43b7868897e93f2216cef9221a7ac30ca03",
+    "fcb601aaed9564bbbc46d7d91d690ed154cef619",
+    "71d1621a7c88d84b43f9a59f551f522f1fc59801",
+    "1c2b0d8c1db9da49093e27678e63f2767bc13c78",
+    "c54462cae4781ed2d43a243a9756637b63e5cb8d",
+    "1b753734d88775af29c3b5bcc7c36ca97dc53417",
+    "6bbaebbbb8a3d305c88fadee8b06a953ef668a91",
+    "d2d7137c9d82bb59d5b25ea18198f530782f9990",
+    "4bd2316881748f9bc3c8272a91966f78eb226900",
+    "ba3caaf67483d64feffb4b79979cc5d5f92db897",
+    "3678e02b00bac9332c56d121ac23e74506988f9c",
+    "3d655e369d7e4280192fef3ee7f1514c11a5cc07",
+    "682c8c0b849bee5e8be04e7d532f3efd5542d14f",
+    "36c631f03a7d9e007ee46e9666862f9b4dc5d363",
+    "52c77570709259eacd245594752d742609ab02b2",
+    "d48071026ccc0444f6c8b3e1ab5b007f874d5c27"
+   ]
+  },
+  {
+   "repo": "MatchPoint-Deck2",
+   "path": "matchpoint/proto_type/agent-adapters.tsx",
+   "sha256": "3857880609bde9545dd543ef1788ce7b1c842f9e7d4358cb4a77f85ebfa3fa7e",
+   "refs": [
+    "4182f304b7031f494a1b907d95394af64b59f498"
+   ]
+  },
+  {
+   "repo": "MatchPoint-Deck2",
+   "path": "dashboard/app.jsx",
+   "sha256": "2f8558f1157a52d1d9705c81d168fb18fd69796bc369ad645c091f520a3652d4",
+   "refs": [
+    "3bb1adb8f044df66fbe1a74532d3dbd2221f8525",
+    "4182f304b7031f494a1b907d95394af64b59f498"
+   ]
+  },
+  {
+   "repo": "MatchPoint-Deck2",
+   "path": "matchpoint/frontend/src/App.tsx",
+   "sha256": "9734a187c816fc87e94d7bdd7049a46837bcf156eda4623350593609b9a63057",
+   "refs": [
+    "3bb1adb8f044df66fbe1a74532d3dbd2221f8525",
+    "4182f304b7031f494a1b907d95394af64b59f498"
+   ]
+  },
+  {
+   "repo": "MatchPoint-Deck2",
+   "path": "matchpoint/frontend/src/components/CoachingAnalytics.jsx",
+   "sha256": "ab34c5f209aace43655df91e50618de1782ed7eee0e784bac907eebe5f3e7740",
+   "refs": [
+    "3bb1adb8f044df66fbe1a74532d3dbd2221f8525",
+    "4182f304b7031f494a1b907d95394af64b59f498"
+   ]
+  },
+  {
+   "repo": "MatchPoint-Deck2",
+   "path": "matchpoint/frontend/src/main.jsx",
+   "sha256": "79dd228d9216385682c6fed3de971be133e5dc74f7d94b3cea2ae00c1d73b0ca",
+   "refs": [
+    "3bb1adb8f044df66fbe1a74532d3dbd2221f8525",
+    "4182f304b7031f494a1b907d95394af64b59f498"
+   ]
+  },
+  {
+   "repo": "MatchPoint-Deck2",
+   "path": "matchpoint/matchpoint/frontend/src/App.tsx",
+   "sha256": "9734a187c816fc87e94d7bdd7049a46837bcf156eda4623350593609b9a63057",
+   "refs": [
+    "3bb1adb8f044df66fbe1a74532d3dbd2221f8525",
+    "4182f304b7031f494a1b907d95394af64b59f498"
+   ]
+  },
+  {
+   "repo": "MatchPoint-Deck2",
+   "path": "matchpoint/matchpoint/frontend/src/components/CoachingAnalytics.jsx",
+   "sha256": "ab34c5f209aace43655df91e50618de1782ed7eee0e784bac907eebe5f3e7740",
+   "refs": [
+    "3bb1adb8f044df66fbe1a74532d3dbd2221f8525",
+    "4182f304b7031f494a1b907d95394af64b59f498"
+   ]
+  },
+  {
+   "repo": "MatchPoint-Deck2",
+   "path": "matchpoint/matchpoint/frontend/src/main.jsx",
+   "sha256": "79dd228d9216385682c6fed3de971be133e5dc74f7d94b3cea2ae00c1d73b0ca",
+   "refs": [
+    "3bb1adb8f044df66fbe1a74532d3dbd2221f8525",
+    "4182f304b7031f494a1b907d95394af64b59f498"
+   ]
+  },
+  {
+   "repo": "MatchPoint-Deck2",
+   "path": "src/App.jsx",
+   "sha256": "f05238475add84b63be8423a4eeee2cbe17e7f5750571d9a900b38eeb0cc9172",
+   "refs": [
+    "3bb1adb8f044df66fbe1a74532d3dbd2221f8525",
+    "4182f304b7031f494a1b907d95394af64b59f498"
+   ]
+  },
+  {
+   "repo": "MatchPoint-Deck2",
+   "path": "src/components/BusinessImpactView.tsx",
+   "sha256": "7c21a2ac2bfae4b5c75788a2786a4fdd2ded581569e768abd9edcb666ed3537f",
+   "refs": [
+    "3bb1adb8f044df66fbe1a74532d3dbd2221f8525",
+    "4182f304b7031f494a1b907d95394af64b59f498"
+   ]
+  },
+  {
+   "repo": "MatchPoint-Deck2",
+   "path": "src/main.jsx",
+   "sha256": "a42cf5dcafb29db14360feda81e7d2d12ff267b5fea2d0477fec5a6accc7a044",
+   "refs": [
+    "3bb1adb8f044df66fbe1a74532d3dbd2221f8525",
+    "4182f304b7031f494a1b907d95394af64b59f498"
+   ]
+  },
+  {
+   "repo": "matchpoint-website",
+   "path": "js/AdvancedValidationDashboard.jsx",
+   "sha256": "e57395027223517bcd90a139f59c5c73abaea38ed24310aa3a4c6ae992af680e",
+   "refs": [
+    "ef5ad0f1a7eee4d3cfdf677f650eb53d6d1b9d31"
+   ]
+  },
+  {
+   "repo": "matchpoint-website",
+   "path": "js/AnalyticsDashboard.jsx",
+   "sha256": "ddb18e76725c9e90d355213a02fa159474c14a34230d70d91707fe4652d04f71",
+   "refs": [
+    "ef5ad0f1a7eee4d3cfdf677f650eb53d6d1b9d31"
+   ]
+  },
+  {
+   "repo": "matchpoint-website",
+   "path": "js/BiometricMonitor.tsx",
+   "sha256": "3784baa03b2866f80734327817634e34e3a4e42d1f6fa541ab491b1cdafac466",
+   "refs": [
+    "ef5ad0f1a7eee4d3cfdf677f650eb53d6d1b9d31"
+   ]
+  },
+  {
+   "repo": "matchpoint-website",
+   "path": "js/BusinessImpactView.tsx",
+   "sha256": "668ca851049dedd4e8fba91ebf8e474e8a4ab46f104fecac6d4921524a801dca",
+   "refs": [
+    "ef5ad0f1a7eee4d3cfdf677f650eb53d6d1b9d31"
+   ]
+  },
+  {
+   "repo": "matchpoint-website",
+   "path": "js/ChatHistoryDetail.jsx",
+   "sha256": "11eab1124af794a8802d396667cb0604d94a533aef0b7e48c17a1d3f220a6d69",
+   "refs": [
+    "ef5ad0f1a7eee4d3cfdf677f650eb53d6d1b9d31"
+   ]
+  },
+  {
+   "repo": "matchpoint-website",
+   "path": "js/CourtHeatmap.tsx",
+   "sha256": "4a5cf6fead7ed37492e97a376b20e10303139a83d30b43bac9173712afdc614c",
+   "refs": [
+    "ef5ad0f1a7eee4d3cfdf677f650eb53d6d1b9d31"
+   ]
+  },
+  {
+   "repo": "matchpoint-website",
+   "path": "js/CurrentCue.tsx",
+   "sha256": "5f1b5917a58cbc39d9950d6bc208f04565b4f981812f1f7f53c86b66b13760f8",
+   "refs": [
+    "ef5ad0f1a7eee4d3cfdf677f650eb53d6d1b9d31"
+   ]
+  },
+  {
+   "repo": "matchpoint-website",
+   "path": "js/DashboardHeader.tsx",
+   "sha256": "f6460063503c46e3f93fcd7c1d7b77b889f4ee7324dca2a08567108a8557cefc",
+   "refs": [
+    "ef5ad0f1a7eee4d3cfdf677f650eb53d6d1b9d31"
+   ]
+  },
+  {
+   "repo": "matchpoint-website",
+   "path": "js/DemoControls.tsx",
+   "sha256": "a240394cc6bc3bfc999056f298bb13b9a6b2fe1591f07b6e566bf426979e4758",
+   "refs": [
+    "ef5ad0f1a7eee4d3cfdf677f650eb53d6d1b9d31"
+   ]
+  },
+  {
+   "repo": "matchpoint-website",
+   "path": "js/EchoProtocolVisualization.tsx",
+   "sha256": "68c011dde903f9722ead0975dde0684bf28d6fb087eea80774550e9165014e9a",
+   "refs": [
+    "ef5ad0f1a7eee4d3cfdf677f650eb53d6d1b9d31"
+   ]
+  },
+  {
+   "repo": "matchpoint-website",
+   "path": "js/EnhancedPitchDeck.jsx",
+   "sha256": "7a26d09f38621f260adcdb0d1a08414c6aa38bbd17f794149b6cc0be697d398e",
+   "refs": [
+    "ef5ad0f1a7eee4d3cfdf677f650eb53d6d1b9d31"
+   ]
+  },
+  {
+   "repo": "matchpoint-website",
+   "path": "js/EnterpriseMetricsDashboard.tsx",
+   "sha256": "d4d5e825022719b64309fdce115a4eaf14c84b0f1abb490ee35c3bcf20480a54",
+   "refs": [
+    "ef5ad0f1a7eee4d3cfdf677f650eb53d6d1b9d31"
+   ]
+  },
+  {
+   "repo": "matchpoint-website",
+   "path": "js/HeaderTabs.jsx",
+   "sha256": "4a6152691a5755ee10e854360a8ae41af971fc89a0bf014556a482fc8f3334a7",
+   "refs": [
+    "ef5ad0f1a7eee4d3cfdf677f650eb53d6d1b9d31"
+   ]
+  },
+  {
+   "repo": "matchpoint-website",
+   "path": "js/Layout.jsx",
+   "sha256": "9d01f05d69cbdc777ec99851276c42d38fdcf4160df5997a8cecba7d9ff8bdd2",
+   "refs": [
+    "ef5ad0f1a7eee4d3cfdf677f650eb53d6d1b9d31"
+   ]
+  },
+  {
+   "repo": "matchpoint-website",
+   "path": "js/LazyLineChart.jsx",
+   "sha256": "4038f36bcdae9e780dfa6be92cbba705bc33163067e7f70318608b231c573700",
+   "refs": [
+    "ef5ad0f1a7eee4d3cfdf677f650eb53d6d1b9d31"
+   ]
+  },
+  {
+   "repo": "matchpoint-website",
+   "path": "js/LiveDashboardEnhanced.tsx",
+   "sha256": "65f7d5d034f1a47731b394c51dfef9ff926434352d56988f6214b029680d5332",
+   "refs": [
+    "ef5ad0f1a7eee4d3cfdf677f650eb53d6d1b9d31"
+   ]
+  },
+  {
+   "repo": "matchpoint-website",
+   "path": "js/MVSystem.jsx",
+   "sha256": "bef9f82c2e2094e1a3bca30bf07e0680f1add9eee306cab71e7ef26d971ff798",
+   "refs": [
+    "ef5ad0f1a7eee4d3cfdf677f650eb53d6d1b9d31"
+   ]
+  },
+  {
+   "repo": "matchpoint-website",
+   "path": "js/MainDashboard.tsx",
+   "sha256": "bc7912c2d0b1b3fa4b60e622b274d5c722542f6112a14a4cc63b33f4941b9212",
+   "refs": [
+    "ef5ad0f1a7eee4d3cfdf677f650eb53d6d1b9d31"
+   ]
+  },
+  {
+   "repo": "matchpoint-website",
+   "path": "js/MetricCard.tsx",
+   "sha256": "7b3cd9795ce692a36b35766bbf5e5577ed18ea983829885a65378f36bc590194",
+   "refs": [
+    "ef5ad0f1a7eee4d3cfdf677f650eb53d6d1b9d31"
+   ]
+  },
+  {
+   "repo": "matchpoint-website",
+   "path": "js/PerformanceRadar.tsx",
+   "sha256": "6801d35b4d0cdf3af302abbdcda5d1ed062af42cc9c187c3f4ad7787ffdf5d65",
+   "refs": [
+    "ef5ad0f1a7eee4d3cfdf677f650eb53d6d1b9d31"
+   ]
+  },
+  {
+   "repo": "matchpoint-website",
+   "path": "js/PreseedDemoDashboard.jsx",
+   "sha256": "18c0d3d4a42422155799b9af14625a653d8409c627276d08a23cbc4756f3f063",
+   "refs": [
+    "ef5ad0f1a7eee4d3cfdf677f650eb53d6d1b9d31"
+   ]
+  },
+  {
+   "repo": "matchpoint-website",
+   "path": "js/Scoreboard.tsx",
+   "sha256": "b70542cc7c03233a92e9929b36d38637ab8801c08389cd2e0fedfadddeb1b6da",
+   "refs": [
+    "ef5ad0f1a7eee4d3cfdf677f650eb53d6d1b9d31"
+   ]
+  },
+  {
+   "repo": "matchpoint-website",
+   "path": "js/ServiceHealthIndicator.tsx",
+   "sha256": "5092bfbf98fa5fd6d2b33eaf5af4806e4a0a839892e1cb797e76d3b48d82a9e9",
+   "refs": [
+    "ef5ad0f1a7eee4d3cfdf677f650eb53d6d1b9d31"
+   ]
+  },
+  {
+   "repo": "matchpoint-website",
+   "path": "js/SolarControlSystem.jsx",
+   "sha256": "908d85976b923ffc57c0a0b962e452d43f93953b239b115be411e9388580c65a",
+   "refs": [
+    "ef5ad0f1a7eee4d3cfdf677f650eb53d6d1b9d31"
+   ]
+  },
+  {
+   "repo": "matchpoint-website",
+   "path": "js/SplashScreen.jsx",
+   "sha256": "6e5eb0d7985645f164af43c3b65574f6ff76a75569f6445d2ab93cd40af9a98d",
+   "refs": [
+    "ef5ad0f1a7eee4d3cfdf677f650eb53d6d1b9d31"
+   ]
+  },
+  {
+   "repo": "matchpoint-website",
+   "path": "js/SystemStatusWidget.jsx",
+   "sha256": "53df47d18493f48c91eee932b330becd1a92cdcc42851369720730e6707dcd15",
+   "refs": [
+    "ef5ad0f1a7eee4d3cfdf677f650eb53d6d1b9d31"
+   ]
+  },
+  {
+   "repo": "matchpoint-website",
+   "path": "js/TennisCoachingConsole.jsx",
+   "sha256": "892af342d7051c95154fa2024bcdb7bc14fad46604e3cf3de840a1a1978be291",
+   "refs": [
+    "ef5ad0f1a7eee4d3cfdf677f650eb53d6d1b9d31"
+   ]
+  },
+  {
+   "repo": "matchpoint-website",
+   "path": "js/TennisDashboard.tsx",
+   "sha256": "38768884c9d9bbee015724be57e7975db8cc123d4ccbce66fb4cabf79479b2ba",
+   "refs": [
+    "ef5ad0f1a7eee4d3cfdf677f650eb53d6d1b9d31"
+   ]
+  },
+  {
+   "repo": "matchpoint-website",
+   "path": "js/Timeline.tsx",
+   "sha256": "a49eee3c4bb8fdb87a25058d7c065e20fed3de374bc69e667b112ae80ffa4e1a",
+   "refs": [
+    "ef5ad0f1a7eee4d3cfdf677f650eb53d6d1b9d31"
+   ]
+  },
+  {
+   "repo": "matchpoint-website",
+   "path": "js/TimelineItem.jsx",
+   "sha256": "f631d63e5c6cb7dc5e36a756fee278456c49a925aa338389b8177e9400e0b43c",
+   "refs": [
+    "ef5ad0f1a7eee4d3cfdf677f650eb53d6d1b9d31"
+   ]
+  },
+  {
+   "repo": "matchpoint-website",
+   "path": "js/ValidationTestPanel.tsx",
+   "sha256": "dd94104d7f96f5a6f7a8200f1ced7a610ab58a31a3452100e1a1fed1ec968e44",
+   "refs": [
+    "ef5ad0f1a7eee4d3cfdf677f650eb53d6d1b9d31"
+   ]
+  }
+ ],
+ "archives": {
+  "aegis_phase1.zip": {
+   "sha256": "43384788d38b5cc1a90105dbe58db67fd718b07fb681847730f00a80ed253228",
+   "source": {}
+  },
+  "MatchPoint_Phoenix_Pro_v3.1.zip": {
+   "sha256": "a7de6c59360d8add6cb0c0cf74fc52ecd86233952e5248aa12bf8ec112c28f28",
+   "source": {
+    "phoenix-v3.1/src/index.css": "13fcc404e98d9fdbfaf1daccc85ef23843933f2f0e0acd734cf5b8891ed45ff0",
+    "phoenix-v3.1/src/main.jsx": "84c0c791d8eab69333d1ee745a2df022a347cfc0b8856f444cd0da90d51d38bc",
+    "phoenix-v3.1/src/App.jsx": "9c0d3ff19b800dfbc9c94b2fe5b3dc86fc752786c70fdf6bbf6c73579cee1230",
+    "phoenix-v3.1/index.html": "f8e16a1c1b55d9e905bf15d7c33f4a875871b3fac677014b52c8af723d223825",
+    "phoenix-v3.1/postcss.config.js": "9199a4d20e13f66b8be9a348af182f4d14805b93b315db19f95be8432cd8301b",
+    "phoenix-v3.1/tailwind.config.js": "fbb3d607def83edef4f79dd8b2b13c460900d69d9250418e3d9f7e642ac88c10"
+   }
+  },
+  "matchpoint-visual-runtime-phase1.zip": {
+   "sha256": "22f02dd810187b72b16e78a5a152598ad04d71a2d27bcae627ee71dee4370567",
+   "source": {
+    "matchpoint-visual-runtime/tests/runtime.test.js": "70e6481d81f85d4c32c6c151c182c46113253d637ac7a673ddf3d4c9fd397a4c",
+    "matchpoint-visual-runtime/src/index.js": "0e1987bfb5d51b13d2046817cd8a33ffc8d661ce048951cf5be62af66bdce028",
+    "matchpoint-visual-runtime/src/animation-clock.js": "8ea2477e583e74325c2ea39107525453f2c6170fd8fa75b57b2195c026c0db44",
+    "matchpoint-visual-runtime/src/trajectory.js": "b109b9ccbca4b29773c7c82035aa5f02cfac774f711014d0dd9a8c4f76cc8e2e",
+    "matchpoint-visual-runtime/src/heatmap.js": "7488e592980bee9d85f61d78fad8ee8ff171db5969b66868338a6f8a6fe3c34e"
+   }
+  },
+  "MatchPoint_Phoenix_Parent_Integration.zip": {
+   "sha256": "4c9075476d6453a986c2552f6b09eb6be8434e59049327f8aebb57dff0574335",
+   "source": {
+    "index.html": "85921a813967c15be4f732e0556e52cce56411c0cb234264ca36304a457810e8",
+    "phoenix-src/index.html": "f8e16a1c1b55d9e905bf15d7c33f4a875871b3fac677014b52c8af723d223825",
+    "phoenix-src/postcss.config.js": "9199a4d20e13f66b8be9a348af182f4d14805b93b315db19f95be8432cd8301b",
+    "phoenix-src/tailwind.config.js": "fbb3d607def83edef4f79dd8b2b13c460900d69d9250418e3d9f7e642ac88c10",
+    "phoenix-src/vite.config.js": "20038e216b1f9e9a8ab44f072c02a507dda5718c9fd651555d9bf4bc7e50d309",
+    "phoenix-src/src/index.css": "13fcc404e98d9fdbfaf1daccc85ef23843933f2f0e0acd734cf5b8891ed45ff0",
+    "phoenix-src/src/main.jsx": "22769a98e09e86fd7f6a23c232f4a88518aa6568036dd4e11dfa1bd7d8a52fda",
+    "phoenix-src/src/App.jsx": "9c0d3ff19b800dfbc9c94b2fe5b3dc86fc752786c70fdf6bbf6c73579cee1230",
+    "phoenix-src/src/Replay.jsx": "016e94300dae2071e4542c34f1ddad42fa2cc83b33a0dcab5c460ab5a5fba632",
+    "assets/js/ao2022_frames.js": "27a785715d87613e23d15430dd53787f66849fbb863c2fbdff62f3983766dab3"
+   }
+  },
+  "MatchPoint_AEGIS_Unified.zip": {
+   "sha256": "e40664e58b816b82c60fab9ca396ba77b8f710502fe919d6cc6abbc8e9e06564",
+   "source": {
+    "preview.html": "0145f4b12c24cf58b2a15f6f23bae1ba7c28ddf16d35155403bc334cceb51176",
+    "assets/css/aegis-unified.css": "b87e82558a6013ccf8ba0a8c1328aad38d0db1edf126b40bab8383758a76a434",
+    "assets/js/ao2022_frames.js": "27a785715d87613e23d15430dd53787f66849fbb863c2fbdff62f3983766dab3",
+    "assets/js/aegis-unified.js": "2292ec4dfe0237abd31c5e2e0af742ea5ab9f2f05b362f1f77911bf87290429a",
+    "index.html": "3f8ef88d745234e5874cdad4047b24b3e24d5704b6bc2331bf6110273c39c923",
+    "index.original.html": "85921a813967c15be4f732e0556e52cce56411c0cb234264ca36304a457810e8"
+   }
+  },
+  "AEGIS-Complete-Source.zip": {
+   "sha256": "b58b1f14df33bbab4ade32d262b87a094c8e40f5fb5e63dcdd04ba691b761a7d",
+   "source": {
+    "aegis-ui/postcss.config.js": "e32657baf631d7c5f4dc67b4b2ee0ec8e7d5b3c41860e09cddce7c0377cd80bc",
+    "aegis-ui/tailwind.config.js": "13483be039561f7c1b01137418ddb1ea45683ff29aab12b09f23118167fd05d7",
+    "aegis-ui/vite.config.ts": "4a148f756a5093653fec91cac1ad67bea4db8cb3c4d04fd5b26e62c9350c3bc3",
+    "aegis-ui/public/data/ao2022_bounces.js": "b3915247eef6a649f697fe0fd0c298ceb7f28b46eadd4bb3df8a8d306adffda5",
+    "aegis-ui/public/data/ao2022_frames.js": "f92587cc0a2e93fc5bc46927a73afff96a87cf2d609ad63cf3d807843dbcfd0c",
+    "aegis-ui/public/data/ao2022_match_panel.js": "8cd66568dac081d82e6dd75acdb1eab9ca4b825c1368a0e37fa6dd6d47eff7ca",
+    "aegis-ui/public/data/integration-example.js": "91f23443713ec965bfd2aef6d2901cd27451a6c0f859427770a46a35f87fc492",
+    "aegis-ui/public/data/sync-engine-core.js": "1a5e69fa51489e346229a28734ec0f59cd3e2eb4567f91c2b6c5832b01d41fbd",
+    "aegis-ui/public/data/timeline-beats.js": "37d1dfd0b807cfe867b40d32a7eb3d47c0e3624cf5cf2ff3bc0f70a9df24f3ef",
+    "aegis-ui/src/App.tsx": "58624f0c548fb03f5f7b295f8b999af3c3f5a731d6c894b4ae98ae9f764fa460",
+    "aegis-ui/src/index.css": "67ca57074cdc2d592b9369b06ed7fb35ac31ae9a6e64406ccdb6a4dad632db3b",
+    "aegis-ui/src/main.tsx": "9708630c251f2a85053e87d002a85c8f6d3d1f72381d04ad75f64b8061da5245",
+    "aegis-ui/src/components/ActionCenter.tsx": "770eb91885aa071cd35d98f697d5c6d0ac1dfd71cf098a101662a9da30c61a86",
+    "aegis-ui/src/components/AegisPitchContainer.tsx": "02c6e52a2a5c271faedbc8bfd2fe63639783894c4342738392bb0864c66ec308",
+    "aegis-ui/src/components/AudioRehearsalPanel.tsx": "cd057e6d2b26520c3f7e698ba74195407c486a5f8f059c102a08aacb3fcaad8f",
+    "aegis-ui/src/components/BentoGrid.tsx": "8d36d5c8812f528f838ad6fbbe8c408d89152ead9e6c66356af68839ea4e71c2",
+    "aegis-ui/src/components/ComposureArc.tsx": "43bab80e479508e6d6a34646aacec4d28f1cd72c4a6e0602795136d990682362",
+    "aegis-ui/src/components/Court3D.tsx": "2c5aea5a983b933b280e4ac0219b38231259cd781a6e286d010429e73b21f6d8",
+    "aegis-ui/src/components/CourtCanvas.tsx": "65c3b6a1b8f82b6fcefcd92c08f8790c6b9312a39dd0f751a71132c0741f94ff",
+    "aegis-ui/src/components/ELCVerdictPanel.tsx": "5876241d48f928f48d799d22d3191f7a37923a0cf4831f3670d86f9cf1f20e87",
+    "aegis-ui/src/components/FaultFeedPanel.tsx": "e29f360a608fc0c3595ff67cf384a483f300992954a91f06d478ab3931f91306",
+    "aegis-ui/src/components/HeightChart.tsx": "2a4eb0e2d8298e45b06f45360a471da0bd62bcc186c140ebee857858143187b1",
+    "aegis-ui/src/components/KineticChainPanel.tsx": "b5d5b4d8550c03779689355b034feea340f8c78cdf60b9f4d48048541faf9752",
+    "aegis-ui/src/components/LineCallMinimap.tsx": "1113135e5dbfbdf99a38fa38dc356735542ccfbe705a4b38ca32ce55e7aaccb9",
+    "aegis-ui/src/components/MatchClock.tsx": "68f61b0e6ef53410c59088dcad73f929eca00156a9d3dfd990171def6a3345a1",
+    "aegis-ui/src/components/MetricsPanel.tsx": "34da8f538f0dcac0889b7b94b9d03735bc55688cf925ad57ae559904a6f8a895",
+    "aegis-ui/src/components/OfficialsPanel.tsx": "921110ce866e8689f796c0299310c7501ee8f1c727fa85107bbbd574b5566e54",
+    "aegis-ui/src/components/PitchDeck.tsx": "f6edb365bb9212e45a7686d2302addf799acda2a0211f2ebc5a05ed73a066771",
+    "aegis-ui/src/components/PixelFilterPanel.tsx": "09c397d45d661004c33c65755347d81fd1986985861105dd152ae1fca85197eb",
+    "aegis-ui/src/components/PowerTimelinePanel.tsx": "9ed85e9e83550fe40176770fc8162a9e73b9a9434576a7d7e151e0f3296e8a90",
+    "aegis-ui/src/components/ScoreboardDisplay.tsx": "d2d88727b38654068e0d7e5409e8d7a467f69d41ed3494b6294b1d91f21051f9",
+    "aegis-ui/src/components/SensorFusionGrid.tsx": "ee5c20044d102f8fa9bad589b0cfae30f1ff02a14f5c83126bfa7469af544c93",
+    "aegis-ui/src/components/ServeSpeedHero.tsx": "56505915cf1ce2b3fbe5cf4625d1c62fad438920516424b6b03a402c8c5fdce9",
+    "aegis-ui/src/components/SessionSummary.tsx": "5fb18b5e624dfab552f57d149235fb767a363c80e1ba9dd2431b15071b14c14d",
+    "aegis-ui/src/components/ShotAnalytics.tsx": "dcc1c120dcc9cfa0da28ed3cc078ed341c9b8688409ef90f877a2d7257f8c685",
+    "aegis-ui/src/components/SkeletonViewer.tsx": "d52117f3e7b654ec05a6a0ab87992d60d52fc760f5e925722451a666d1aeb2ef",
+    "aegis-ui/src/components/Sparkles.tsx": "1a8c518848dc63304c76f7ae3538cd4109d39bf705cf4caed6340a8c1b76dedc",
+    "aegis-ui/src/components/Spotlight.tsx": "bb03817dba1feae90ff01cfa9fcba6afe1b9a97e3a1226e46e880ee34b241d5e",
+    "aegis-ui/src/components/SQSGauge.tsx": "f54fa6c4d4cda7ed4455fe34c1f9cd261b1b356b971cc2e0855bcec5239160b0",
+    "aegis-ui/src/components/StatusBar.tsx": "a8a4d682eb246591162037acdbfde6b44f8ecb9fb5766edb8c89291da6eb6254",
+    "aegis-ui/src/components/TacticalEdgePanel.tsx": "498619dc53f25d67bd5c1c8c5cfc99ae1248838f8a770c43bff9dfb078ac4828",
+    "aegis-ui/src/components/TacticalLog.tsx": "f2628d5de9bb2c991bb1ef1be029f0a0f3f5691602e54c2636fc0ea8a2982227",
+    "aegis-ui/src/components/TacticalModalityPanel.tsx": "d3e24cac58b04ab7b1c33329bec03e8094ac9acf7bba883916cd29b1890e9c5a",
+    "aegis-ui/src/components/TextGenerateEffect.tsx": "e9dfc72945ae700ebdaaec0665419f1ab0c06ce77618bf8aa70c0093cc273f4d",
+    "aegis-ui/src/hooks/useAegisAudio.ts": "cf13ed9e79e29e5ff8c5076c1d51ebf934bea9889c0dba1d761c3a587531cebb",
+    "aegis-ui/src/hooks/useAegisCoaching.ts": "1f8100b888c24ddf90ce8630e2a5f9b206dc1b7c9cbde6604f5c343795a3288f",
+    "aegis-ui/src/hooks/useAegisFeed.ts": "6af45ae00e5fe1ae26f56e80fcda4485ea730843b35af4968db056b8040e1cf1",
+    "aegis-ui/src/hooks/useAegisIntelligence.ts": "daa2f21bfb95916cac9f4921a358fc0d2da6695bdb7e91d79011b2bdf6a89813",
+    "aegis-ui/src/hooks/useAO2022Playback.ts": "ba88441f7becfe3dea2f5d2e04ceef3b93d841ee139042a493fc9ce93d33e9ef",
+    "aegis-ui/src/hooks/usePixelFilterTelemetry.ts": "42a72ccc04910ab90d7c38428c512f9bf7b235a304ef811ca5191ca673632eaf",
+    "aegis-ui/src/lib/utils.ts": "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27",
+    "aegis-ui/src/types/aegis.ts": "4ecd3237ec9af0917f8bf692a9376197ba8116d2cd2dfb1c6b90a3a8afa1364f",
+    "aegis-bridge/src/MockPublisher.ts": "30b96f441a25b864a2b41bf0a9793a107b92b695b795d26e86625efa40ec28d8",
+    "aegis-bridge/src/PacketDecoder.ts": "901d6c9e26625629d01faaa138643b07c159b399aed2d5ab08767ae0184cd030"
+   }
+  },
+  "MatchPoint_AEGIS_Unified_V2_Phase2.zip": {
+   "sha256": "4de13c6c1d5c12b3e21b8a50fc4efa6e2cf9d155c1afb2df43b7c4eb50315bf1",
+   "source": {
+    "overlay/aegis-replay-preview.html": "edfcbeee797f897f8ce1f7b9731a5891c9ed70493f6fa2d95df35f33eb08e957",
+    "overlay/assets/css/matchflow-replay.css": "741d28f5156981826f024986c5dedb02cadd9ca1b18d8a050262bdbf1c9b684a",
+    "overlay/assets/css/tactical-wheel.css": "7d0b4ecf0eb1b11714c3d79f175ccb4065d0e0bba612367c731d3880db6f565d",
+    "overlay/assets/js/ao2022_bounces.js": "b3915247eef6a649f697fe0fd0c298ceb7f28b46eadd4bb3df8a8d306adffda5",
+    "overlay/assets/js/ao2022_demo_sequence.js": "636843a51c667c80835b17db36eab20a2d8fc4882eb1ea49017bf9bc0a5756a6",
+    "overlay/assets/js/ao2022_frames.js": "60f5ea41aacdd530cff64f0eef35c80bcd71be3f5bd98996da5f62df94ef4685",
+    "overlay/assets/js/ao2022_match_panel.js": "01a2051bad947d7142564a7cb896c500ad65acde8c6170278fa3a22b3fb03113",
+    "overlay/assets/js/matchflow-replay.js": "237608e438010cbe4ddbd7cb3681e063c782e4fb194560b305bad2635570290b",
+    "overlay/assets/js/metrology-replay-adapter.js": "d33d427a692a8ed4990b09d11586beb225ac7ea96147dc714445a591ba0ebd42",
+    "overlay/assets/js/tactical-wheel.js": "d84a2c70aaf2f865c38c75ae89fee8ca3d9abaf9f73b23e1b29faf57c4428543",
+    "overlay/index.html": "2749608eda13f199b218f216a998f10292bf507607f204e01e62ce86f801de31",
+    "overlay/oracle-council.html": "e6889ccef542404cfdb11e91dc499c0125f8f74acedd2cf0cda395d74e1e8818",
+    "overlay/suno_wheel_payload.html": "4eb73250c2c046b7a1e39f8459410106e425257ce6b4e28709cc42f59a23d317",
+    "overlay/vite.config.js": "28cf73ebb89c38f13cafdecf68488888caa993b88dc7b04845c23dc01d1f09c3"
+   }
+  }
+ },
+ "hive_vs_complete": {
+  "aegis-ui/tsconfig.json": "exact",
+  "aegis-ui/vite.config.ts": "exact",
+  "aegis-ui/src/App.tsx": "exact",
+  "aegis-ui/src/index.css": "exact",
+  "aegis-ui/src/main.tsx": "exact",
+  "aegis-ui/src/components/ActionCenter.tsx": "exact",
+  "aegis-ui/src/components/AegisPitchContainer.tsx": "exact",
+  "aegis-ui/src/components/AudioRehearsalPanel.tsx": "exact",
+  "aegis-ui/src/components/BentoGrid.tsx": "exact",
+  "aegis-ui/src/components/ComposureArc.tsx": "exact",
+  "aegis-ui/src/components/Court3D.tsx": "exact",
+  "aegis-ui/src/components/CourtCanvas.tsx": "exact",
+  "aegis-ui/src/components/ELCVerdictPanel.tsx": "exact",
+  "aegis-ui/src/components/FaultFeedPanel.tsx": "exact",
+  "aegis-ui/src/components/HeightChart.tsx": "exact",
+  "aegis-ui/src/components/KineticChainPanel.tsx": "exact",
+  "aegis-ui/src/components/LineCallMinimap.tsx": "exact",
+  "aegis-ui/src/components/MatchClock.tsx": "exact",
+  "aegis-ui/src/components/MetricsPanel.tsx": "exact",
+  "aegis-ui/src/components/OfficialsPanel.tsx": "exact",
+  "aegis-ui/src/components/PitchDeck.tsx": "exact",
+  "aegis-ui/src/components/PixelFilterPanel.tsx": "exact",
+  "aegis-ui/src/components/PowerTimelinePanel.tsx": "exact",
+  "aegis-ui/src/components/ScoreboardDisplay.tsx": "exact",
+  "aegis-ui/src/components/SensorFusionGrid.tsx": "exact",
+  "aegis-ui/src/components/ServeSpeedHero.tsx": "exact",
+  "aegis-ui/src/components/SessionSummary.tsx": "exact",
+  "aegis-ui/src/components/ShotAnalytics.tsx": "exact",
+  "aegis-ui/src/components/SkeletonViewer.tsx": "exact",
+  "aegis-ui/src/components/Sparkles.tsx": "exact",
+  "aegis-ui/src/components/Spotlight.tsx": "exact",
+  "aegis-ui/src/components/SQSGauge.tsx": "exact",
+  "aegis-ui/src/components/StatusBar.tsx": "exact",
+  "aegis-ui/src/components/TacticalEdgePanel.tsx": "exact",
+  "aegis-ui/src/components/TacticalLog.tsx": "exact",
+  "aegis-ui/src/components/TacticalModalityPanel.tsx": "exact",
+  "aegis-ui/src/components/TextGenerateEffect.tsx": "exact",
+  "aegis-ui/src/hooks/useAegisAudio.ts": "exact",
+  "aegis-ui/src/hooks/useAegisCoaching.ts": "exact",
+  "aegis-ui/src/hooks/useAegisFeed.ts": "exact",
+  "aegis-ui/src/hooks/useAegisIntelligence.ts": "exact",
+  "aegis-ui/src/hooks/useAO2022Playback.ts": "exact",
+  "aegis-ui/src/hooks/usePixelFilterTelemetry.ts": "exact",
+  "aegis-ui/src/lib/utils.ts": "exact",
+  "aegis-ui/src/types/aegis.ts": "exact"
+ },
+ "hive_ref": "34df0c12b4ccb158d3a8be4c5e682a3d1876ef63",
+ "unretrieved": [
+  [
+   "The-Hive",
+   "9183a24730a4c475881bd6f9e814e682114cb645",
+   "experiments/matchpoint-prototype/fusion/aegis-ui/src/App.tsx"
+  ],
+  [
+   "The-Hive",
+   "5913f02d9752759178c0c403c96055c636ef4f80",
+   "experiments/matchpoint-prototype/fusion/aegis-ui/src/App.tsx"
+  ],
+  [
+   "The-Hive",
+   "fb99ec8c7ecb1e44921b1849c7d7daeb5b5a91cd",
+   "experiments/matchpoint-prototype/fusion/aegis-ui/src/App.tsx"
+  ],
+  [
+   "The-Hive",
+   "b86628b78f1f46c3d3c20b05b3a8d6db1b174fa2",
+   "experiments/matchpoint-prototype/fusion/aegis-ui/src/App.tsx"
+  ],
+  [
+   "The-Hive",
+   "69fe72f09df47454c9c7cf534ddd9995b89199bd",
+   "experiments/matchpoint-prototype/fusion/aegis-ui/src/App.tsx"
+  ],
+  [
+   "The-Hive",
+   "c9a82bb8467bc8e0b933c6c923cbe13a2c8976e8",
+   "experiments/matchpoint-prototype/fusion/aegis-ui/src/App.tsx"
+  ],
+  [
+   "The-Hive",
+   "2d140cf1f83240aecf82059dd18f3cf82a922a70",
+   "experiments/matchpoint-prototype/fusion/aegis-ui/src/App.tsx"
+  ],
+  [
+   "The-Hive",
+   "193fb82947ef618f330564c4426367de96850445",
+   "experiments/matchpoint-prototype/fusion/aegis-ui/src/App.tsx"
+  ],
+  [
+   "The-Hive",
+   "49f5e5ef05eed30f1fa963e253ec52560ecf374e",
+   "experiments/matchpoint-prototype/fusion/aegis-ui/src/App.tsx"
+  ],
+  [
+   "The-Hive",
+   "f00ed0ead34a4dfccc4666c08617e520898054a3",
+   "experiments/matchpoint-prototype/fusion/aegis-ui/src/App.tsx"
+  ],
+  [
+   "The-Hive",
+   "91405c158f440d43b2eecc46ca5e865729976ae9",
+   "experiments/matchpoint-prototype/fusion/aegis-ui/src/App.tsx"
+  ],
+  [
+   "matchpoint-website",
+   "bbe6cd3fdaf1ba43fc6f70a7f344cf757b0533c7",
+   "js/AdvancedValidationDashboard.jsx"
+  ],
+  [
+   "matchpoint-website",
+   "c983f0cd559c50f7a4f5c3a496619db1792c55c6",
+   "js/AdvancedValidationDashboard.jsx"
+  ],
+  [
+   "matchpoint-website",
+   "bbe6cd3fdaf1ba43fc6f70a7f344cf757b0533c7",
+   "js/AnalyticsDashboard.jsx"
+  ],
+  [
+   "matchpoint-website",
+   "c983f0cd559c50f7a4f5c3a496619db1792c55c6",
+   "js/AnalyticsDashboard.jsx"
+  ],
+  [
+   "matchpoint-website",
+   "bbe6cd3fdaf1ba43fc6f70a7f344cf757b0533c7",
+   "js/BiometricMonitor.tsx"
+  ],
+  [
+   "matchpoint-website",
+   "c983f0cd559c50f7a4f5c3a496619db1792c55c6",
+   "js/BiometricMonitor.tsx"
+  ],
+  [
+   "matchpoint-website",
+   "bbe6cd3fdaf1ba43fc6f70a7f344cf757b0533c7",
+   "js/BusinessImpactView.tsx"
+  ],
+  [
+   "matchpoint-website",
+   "c983f0cd559c50f7a4f5c3a496619db1792c55c6",
+   "js/BusinessImpactView.tsx"
+  ],
+  [
+   "matchpoint-website",
+   "bbe6cd3fdaf1ba43fc6f70a7f344cf757b0533c7",
+   "js/ChatHistoryDetail.jsx"
+  ],
+  [
+   "matchpoint-website",
+   "c983f0cd559c50f7a4f5c3a496619db1792c55c6",
+   "js/ChatHistoryDetail.jsx"
+  ],
+  [
+   "matchpoint-website",
+   "bbe6cd3fdaf1ba43fc6f70a7f344cf757b0533c7",
+   "js/CourtHeatmap.tsx"
+  ],
+  [
+   "matchpoint-website",
+   "c983f0cd559c50f7a4f5c3a496619db1792c55c6",
+   "js/CourtHeatmap.tsx"
+  ],
+  [
+   "matchpoint-website",
+   "bbe6cd3fdaf1ba43fc6f70a7f344cf757b0533c7",
+   "js/CurrentCue.tsx"
+  ],
+  [
+   "matchpoint-website",
+   "c983f0cd559c50f7a4f5c3a496619db1792c55c6",
+   "js/CurrentCue.tsx"
+  ],
+  [
+   "matchpoint-website",
+   "bbe6cd3fdaf1ba43fc6f70a7f344cf757b0533c7",
+   "js/DashboardHeader.tsx"
+  ],
+  [
+   "matchpoint-website",
+   "c983f0cd559c50f7a4f5c3a496619db1792c55c6",
+   "js/DashboardHeader.tsx"
+  ],
+  [
+   "matchpoint-website",
+   "bbe6cd3fdaf1ba43fc6f70a7f344cf757b0533c7",
+   "js/DemoControls.tsx"
+  ],
+  [
+   "matchpoint-website",
+   "c983f0cd559c50f7a4f5c3a496619db1792c55c6",
+   "js/DemoControls.tsx"
+  ],
+  [
+   "matchpoint-website",
+   "bbe6cd3fdaf1ba43fc6f70a7f344cf757b0533c7",
+   "js/EchoProtocolVisualization.tsx"
+  ],
+  [
+   "matchpoint-website",
+   "c983f0cd559c50f7a4f5c3a496619db1792c55c6",
+   "js/EchoProtocolVisualization.tsx"
+  ],
+  [
+   "matchpoint-website",
+   "bbe6cd3fdaf1ba43fc6f70a7f344cf757b0533c7",
+   "js/EnhancedPitchDeck.jsx"
+  ],
+  [
+   "matchpoint-website",
+   "c983f0cd559c50f7a4f5c3a496619db1792c55c6",
+   "js/EnhancedPitchDeck.jsx"
+  ],
+  [
+   "matchpoint-website",
+   "bbe6cd3fdaf1ba43fc6f70a7f344cf757b0533c7",
+   "js/EnterpriseMetricsDashboard.tsx"
+  ],
+  [
+   "matchpoint-website",
+   "c983f0cd559c50f7a4f5c3a496619db1792c55c6",
+   "js/EnterpriseMetricsDashboard.tsx"
+  ],
+  [
+   "matchpoint-website",
+   "bbe6cd3fdaf1ba43fc6f70a7f344cf757b0533c7",
+   "js/HeaderTabs.jsx"
+  ],
+  [
+   "matchpoint-website",
+   "c983f0cd559c50f7a4f5c3a496619db1792c55c6",
+   "js/HeaderTabs.jsx"
+  ],
+  [
+   "matchpoint-website",
+   "bbe6cd3fdaf1ba43fc6f70a7f344cf757b0533c7",
+   "js/Layout.jsx"
+  ],
+  [
+   "matchpoint-website",
+   "c983f0cd559c50f7a4f5c3a496619db1792c55c6",
+   "js/Layout.jsx"
+  ],
+  [
+   "matchpoint-website",
+   "bbe6cd3fdaf1ba43fc6f70a7f344cf757b0533c7",
+   "js/LazyLineChart.jsx"
+  ],
+  [
+   "matchpoint-website",
+   "c983f0cd559c50f7a4f5c3a496619db1792c55c6",
+   "js/LazyLineChart.jsx"
+  ],
+  [
+   "matchpoint-website",
+   "bbe6cd3fdaf1ba43fc6f70a7f344cf757b0533c7",
+   "js/LiveDashboardEnhanced.tsx"
+  ],
+  [
+   "matchpoint-website",
+   "c983f0cd559c50f7a4f5c3a496619db1792c55c6",
+   "js/LiveDashboardEnhanced.tsx"
+  ],
+  [
+   "matchpoint-website",
+   "bbe6cd3fdaf1ba43fc6f70a7f344cf757b0533c7",
+   "js/MVSystem.jsx"
+  ],
+  [
+   "matchpoint-website",
+   "c983f0cd559c50f7a4f5c3a496619db1792c55c6",
+   "js/MVSystem.jsx"
+  ],
+  [
+   "matchpoint-website",
+   "bbe6cd3fdaf1ba43fc6f70a7f344cf757b0533c7",
+   "js/MainDashboard.tsx"
+  ],
+  [
+   "matchpoint-website",
+   "c983f0cd559c50f7a4f5c3a496619db1792c55c6",
+   "js/MainDashboard.tsx"
+  ],
+  [
+   "matchpoint-website",
+   "bbe6cd3fdaf1ba43fc6f70a7f344cf757b0533c7",
+   "js/MetricCard.tsx"
+  ],
+  [
+   "matchpoint-website",
+   "c983f0cd559c50f7a4f5c3a496619db1792c55c6",
+   "js/MetricCard.tsx"
+  ],
+  [
+   "matchpoint-website",
+   "bbe6cd3fdaf1ba43fc6f70a7f344cf757b0533c7",
+   "js/PerformanceRadar.tsx"
+  ],
+  [
+   "matchpoint-website",
+   "c983f0cd559c50f7a4f5c3a496619db1792c55c6",
+   "js/PerformanceRadar.tsx"
+  ],
+  [
+   "matchpoint-website",
+   "bbe6cd3fdaf1ba43fc6f70a7f344cf757b0533c7",
+   "js/PreseedDemoDashboard.jsx"
+  ],
+  [
+   "matchpoint-website",
+   "c983f0cd559c50f7a4f5c3a496619db1792c55c6",
+   "js/PreseedDemoDashboard.jsx"
+  ],
+  [
+   "matchpoint-website",
+   "bbe6cd3fdaf1ba43fc6f70a7f344cf757b0533c7",
+   "js/Scoreboard.tsx"
+  ],
+  [
+   "matchpoint-website",
+   "c983f0cd559c50f7a4f5c3a496619db1792c55c6",
+   "js/Scoreboard.tsx"
+  ],
+  [
+   "matchpoint-website",
+   "bbe6cd3fdaf1ba43fc6f70a7f344cf757b0533c7",
+   "js/ServiceHealthIndicator.tsx"
+  ],
+  [
+   "matchpoint-website",
+   "c983f0cd559c50f7a4f5c3a496619db1792c55c6",
+   "js/ServiceHealthIndicator.tsx"
+  ],
+  [
+   "matchpoint-website",
+   "bbe6cd3fdaf1ba43fc6f70a7f344cf757b0533c7",
+   "js/SolarControlSystem.jsx"
+  ],
+  [
+   "matchpoint-website",
+   "c983f0cd559c50f7a4f5c3a496619db1792c55c6",
+   "js/SolarControlSystem.jsx"
+  ],
+  [
+   "matchpoint-website",
+   "bbe6cd3fdaf1ba43fc6f70a7f344cf757b0533c7",
+   "js/SplashScreen.jsx"
+  ],
+  [
+   "matchpoint-website",
+   "c983f0cd559c50f7a4f5c3a496619db1792c55c6",
+   "js/SplashScreen.jsx"
+  ],
+  [
+   "matchpoint-website",
+   "bbe6cd3fdaf1ba43fc6f70a7f344cf757b0533c7",
+   "js/SystemStatusWidget.jsx"
+  ],
+  [
+   "matchpoint-website",
+   "c983f0cd559c50f7a4f5c3a496619db1792c55c6",
+   "js/SystemStatusWidget.jsx"
+  ],
+  [
+   "matchpoint-website",
+   "bbe6cd3fdaf1ba43fc6f70a7f344cf757b0533c7",
+   "js/TennisCoachingConsole.jsx"
+  ],
+  [
+   "matchpoint-website",
+   "c983f0cd559c50f7a4f5c3a496619db1792c55c6",
+   "js/TennisCoachingConsole.jsx"
+  ],
+  [
+   "matchpoint-website",
+   "bbe6cd3fdaf1ba43fc6f70a7f344cf757b0533c7",
+   "js/TennisDashboard.tsx"
+  ],
+  [
+   "matchpoint-website",
+   "c983f0cd559c50f7a4f5c3a496619db1792c55c6",
+   "js/TennisDashboard.tsx"
+  ],
+  [
+   "matchpoint-website",
+   "bbe6cd3fdaf1ba43fc6f70a7f344cf757b0533c7",
+   "js/Timeline.tsx"
+  ],
+  [
+   "matchpoint-website",
+   "c983f0cd559c50f7a4f5c3a496619db1792c55c6",
+   "js/Timeline.tsx"
+  ],
+  [
+   "matchpoint-website",
+   "bbe6cd3fdaf1ba43fc6f70a7f344cf757b0533c7",
+   "js/TimelineItem.jsx"
+  ],
+  [
+   "matchpoint-website",
+   "c983f0cd559c50f7a4f5c3a496619db1792c55c6",
+   "js/TimelineItem.jsx"
+  ],
+  [
+   "matchpoint-website",
+   "bbe6cd3fdaf1ba43fc6f70a7f344cf757b0533c7",
+   "js/ValidationTestPanel.tsx"
+  ],
+  [
+   "matchpoint-website",
+   "c983f0cd559c50f7a4f5c3a496619db1792c55c6",
+   "js/ValidationTestPanel.tsx"
+  ]
+ ],
+ "scope": "Selected paths at inspected commits. Unretrieved includes deleted or absent paths. Files grouped by repo, path and SHA-256. Archives inventory source extensions only. No deployment inference."
+}
